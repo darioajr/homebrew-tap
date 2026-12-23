@@ -5,21 +5,21 @@
 class KafkoRs < Formula
   desc "Modern Kafka CLI in Rust — speak Kafka from your terminal"
   homepage "https://github.com/darioajr/kafko-rs"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/darioajr/kafko-rs/releases/download/v0.1.0/kafko-rs_0.1.0_darwin_amd64.tar.gz"
-      sha256 "e073d60a22c18a09776f5b91addeb2b5e337d7def520edb0e6fb8b83978ff8bf"
+      url "https://github.com/darioajr/kafko-rs/releases/download/v0.2.0/kafko-rs_0.2.0_darwin_amd64.tar.gz"
+      sha256 "f20c4bf09be0a48f1705aafc4f62b6dc24d286f7b81e522f8616f24950a09276"
 
       define_method(:install) do
         bin.install "kafko-rs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/darioajr/kafko-rs/releases/download/v0.1.0/kafko-rs_0.1.0_darwin_arm64.tar.gz"
-      sha256 "2a290aa18fc4b16b21e4393ecf355e673cb4e4a9bbfae9bac262cdd445aefbe6"
+      url "https://github.com/darioajr/kafko-rs/releases/download/v0.2.0/kafko-rs_0.2.0_darwin_arm64.tar.gz"
+      sha256 "7cad1a5fc5175894996a853c520eee99300b1d3eec189dd5dbd2e44e7d7635b1"
 
       define_method(:install) do
         bin.install "kafko-rs"
@@ -29,15 +29,15 @@ class KafkoRs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/darioajr/kafko-rs/releases/download/v0.1.0/kafko-rs_0.1.0_linux_amd64.tar.gz"
-      sha256 "5433b26212ddab0d41abbc46c4cdf26435b03f279d6402d1db1f15de7bd36e68"
+      url "https://github.com/darioajr/kafko-rs/releases/download/v0.2.0/kafko-rs_0.2.0_linux_amd64.tar.gz"
+      sha256 "a0024a98e5974839e7a2224144abd293cb08450d86d0f1e5b1b3515fc3721cd5"
       define_method(:install) do
         bin.install "kafko-rs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/darioajr/kafko-rs/releases/download/v0.1.0/kafko-rs_0.1.0_linux_arm64.tar.gz"
-      sha256 "930c9e77ac88c370af1bd9d21afc74a49abbdbe98ac0fcfb89466cb934668d7d"
+      url "https://github.com/darioajr/kafko-rs/releases/download/v0.2.0/kafko-rs_0.2.0_linux_arm64.tar.gz"
+      sha256 "0f23597e020d6f05115267d4a43400e25ae6ea07045073603206dd9c40a21029"
       define_method(:install) do
         bin.install "kafko-rs"
       end
