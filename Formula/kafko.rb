@@ -5,13 +5,13 @@
 class Kafko < Formula
   desc "Modern Kafka CLI — speak Kafka from your terminal"
   homepage "https://github.com/darioajr/kafko"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/darioajr/kafko/releases/download/v0.6.0/kafko_0.6.0_darwin_amd64.tar.gz"
-      sha256 "438fd3836db773e3db8b944fcab0527f35ab7355a51a7583662581469859c4f7"
+      url "https://github.com/darioajr/kafko/releases/download/v0.6.1/kafko_0.6.1_darwin_amd64.tar.gz"
+      sha256 "e5e6260693f21237e8d16087d8e6cab9d9b4166fd872bd167336e4e21ee7f5c7"
 
       define_method(:install) do
         bin.install "kafko"
@@ -19,8 +19,8 @@ class Kafko < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/darioajr/kafko/releases/download/v0.6.0/kafko_0.6.0_darwin_arm64.tar.gz"
-      sha256 "69c1410c229dcef3bd312b5dd3b81a85af56582d0849d5c52f66546847773955"
+      url "https://github.com/darioajr/kafko/releases/download/v0.6.1/kafko_0.6.1_darwin_arm64.tar.gz"
+      sha256 "60914b47b52abf546452400dd2e2913f3c526990f6ea08642910c995b929c8c6"
 
       define_method(:install) do
         bin.install "kafko"
@@ -31,16 +31,16 @@ class Kafko < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/darioajr/kafko/releases/download/v0.6.0/kafko_0.6.0_linux_amd64.tar.gz"
-      sha256 "ebc361d0956c5fc155728ff1af17e36c8160a8a347f29be83aa49e9287a105f9"
+      url "https://github.com/darioajr/kafko/releases/download/v0.6.1/kafko_0.6.1_linux_amd64.tar.gz"
+      sha256 "1e3650a5e31bc55852cc353dc88e86ee45e6c5e7bf3119e7dc3de54681a2d5cb"
       define_method(:install) do
         bin.install "kafko"
         prefix.install "THIRD_PARTY_NOTICES"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/darioajr/kafko/releases/download/v0.6.0/kafko_0.6.0_linux_arm64.tar.gz"
-      sha256 "c8ce80a59972a2fc30af3d067e25fb62e1462ce114007e1f3a51cd53a93475cb"
+      url "https://github.com/darioajr/kafko/releases/download/v0.6.1/kafko_0.6.1_linux_arm64.tar.gz"
+      sha256 "bedef84b34ecd665dbf6d469ad2c66595f3efb9bd4aa31a205662214fcf75a70"
       define_method(:install) do
         bin.install "kafko"
         prefix.install "THIRD_PARTY_NOTICES"
